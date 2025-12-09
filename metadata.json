@@ -1,0 +1,5 @@
+{
+  "name": "Rhythm Sparks",
+  "description": "A music visualizer where sparks rain down from a laser beam, reacting to the beat and frequency of your audio.",
+  "requestFramePermissions": []
+}
